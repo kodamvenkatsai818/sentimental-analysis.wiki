@@ -1,0 +1,2 @@
+Welcome to the sentimental-analysis wiki!
+sentimental analysis helps in many for the business approaches it can identify the sentiments of people and van make wise decisions, based on this we can predict what will be the next tweet in twitter, review of product can change it growth or demolish, so this can help to analyse the sentiment of people
